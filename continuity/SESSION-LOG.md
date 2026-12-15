@@ -47,3 +47,6 @@ Author instructed freeze/no manuscript review. Complete private facilitator and 
 
 ## Acquisition readiness and 90-day commercial strategy
 Saved public-safe commercial assessment and source links under publishing/apress/submissions/ACQUISITION-READINESS-AND-90-DAY-STRATEGY-2026-11-26.md. Frozen assets assumed complete for commercial analysis, not independently audited. No manuscript edit, actual reviewer data, author verification or publisher contact. Public repository and AI-policy clearance identified as critical. CAP-006 partial, CAP-009/010 pending.
+
+## 2026-12-15 — documentation reconciliation
+Live main and PR #24 inspected. Initial trees 417/443 files, 35 changed paths, no deletion, 33 frozen-group identities unchanged. 50/50 historical manifest rows and 12/12 Ch41 v2 companion blob identities matched; 140 relative target checks in 13 active documents resolved. Full link sweep exceeded connector call cap; local clone DNS failed. Captured current public-safe author drafts (not historical originals), full tree inventory, current acquisition/navigation overlays and audit record. Private PVP materials and author evidence excluded. No manuscript edit, new CI or approval. CAP-006 partial, CAP-008 deferred, CAP-009 factual evidence and CAP-010 human execution pending. Prompts and frozen figures unchanged.
