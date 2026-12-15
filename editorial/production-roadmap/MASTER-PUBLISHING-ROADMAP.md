@@ -1,4 +1,7 @@
 # Enterprise AI Agent Fabric — Master Publishing Roadmap
+
+
+> **15 December 2026 status overlay:** Historical plan and estimates retained; do not execute old PR/authoring instructions or treat earlier status as live. Read [current state](../../continuity/CURRENT-STATE.md) and [current acquisition addendum](../../publishing/apress/submissions/acquisition-status-addendum.md). Ch1/13/16 manuscripts exist; Ch41 v2 authored and frozen for PVP-41; Ch10 deferred. Current priorities are author facts, rights/AI clearance, independent evidence and commissioning. No publication approval.
 Date: 2026-11-25. Proposed execution baseline, no publisher approval. Frozen architecture, 58 TOC, 30 defaults, 11 stages, ten playbooks, Style Bible and Meridian unchanged.
 
 ## Current verified position
