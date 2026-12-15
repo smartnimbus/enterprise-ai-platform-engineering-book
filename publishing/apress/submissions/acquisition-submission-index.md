@@ -1,5 +1,7 @@
 # Working Apress acquisition package — candidate 2026-11-25
 
+**Current navigation (15 December 2026):** Read [current status addendum](acquisition-status-addendum.md), [additional asset manifest](acquisition-current-assets-2026-12-15.csv) and [current author drafts](author-credibility-package-2026-12-15.md) first. Ch41 v2 is the recommended primary sample, Ch16 technical complement. Historical pinned index below retained for provenance; old open-PR and manuscript-status statements are historical. No approved external submission.
+
 **Book:** The Enterprise AI Agent Fabric: Designing, Governing and Operating AI Agents at Scale
 **State:** IN_REVIEW / WORKING_SUBMISSION_CANDIDATE — NOT APPROVED, NOT SENT.
 **Authority:** Proposal V2 and frozen inputs unchanged. This dated assembly supersedes the production-status descriptions in the historical submission plan only; no substantive proposal amendment. See [status addendum](acquisition-status-addendum.md).
