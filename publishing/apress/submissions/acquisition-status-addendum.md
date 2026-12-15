@@ -1,4 +1,24 @@
-# Acquisition status addendum — 2026-11-25
+# Acquisition status addendum — current 2026-12-15
+
+This current section supersedes earlier production-status statements in Proposal V2, executive pitch, submission plan, roadmap and historical index; those pinned source versions remain unchanged. Working PR #24, not publication approval or external submission.
+
+| Asset | Current verified repository state |
+|---|---|
+| Chapter 1 | [Recovered acquisition draft](../../../manuscript/part-01/chapter-01/chapter-01-acquisition-v1.md); original export and proof pending |
+| Chapter 10 | [Recovered authoring package](../../../editorial/authoring-blueprints/Chapter_10_Authoring_Package_Recovered.md); no completed manuscript located; deferred |
+| Chapter 13 | [Acquisition manuscript](../acquisition-samples/manuscripts/chapter-13-context-acquisition-v1.md), figures and author proof; independent acceptance pending |
+| Chapter 16 | [Acquisition manuscript](../acquisition-samples/manuscripts/chapter-16-gateway-control-plane-acquisition-v1.md), figures and author proof; independent acceptance pending |
+| Chapter 41 | [Signature Revision v2](../../../manuscript/part-07/chapter-41/chapter-41-signature-v2.md), frozen for PVP-41; v1 retained; seven-page fit and proof pending |
+| Decision Atlas | 30 catalogue entries; six F1 page manuscripts and existing author proofs |
+| Practitioner assets | [Chapter 41 records/templates](../../../manuscript/part-07/chapter-41/); 12/12 recorded companion blob identities matched |
+| PVP-41 | [Protocol](../../../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md), private packs prepared; no actual results |
+| Author | [Current drafts](author-credibility-package-2026-12-15.md); facts, rights, permissions, AI disclosure and delivery commitment pending |
+
+58 chapters and 448 chapter pages / approximately 478 total are planning scope, not completed manuscript count. Four distinct chapter manuscript IDs located. Suggested sample order Ch41, Ch16, Ch13, Atlas extracts, optional Ch1; no Ch10 manuscript claimed. Original 50-row acquisition manifest remains historically valid (50/50 blob and size matches); see [current supplement](acquisition-current-assets-2026-12-15.csv) for additional pinned assets. No fresh market verification or publisher contact in this audit. Actual author commitment and publisher eligibility remain unconfirmed.
+
+---
+
+## Historical acquisition status addendum — 2026-11-25
 
 Read alongside unmodified Proposal V2, pitch, dossier and historical submission package. Manuscript-status statements in those documents describe the earlier baseline, not today's production position.
 
