@@ -26,3 +26,6 @@ Author approved plan and requested manuscript. [v2 manuscript](../../manuscript/
 
 ## Practitioner validation programme
 Chapter 41 v2 frozen by explicit author instruction for PVP-41. [Public protocol](../validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) and exact restricted archive hashes preserved. Complete private study pack prepared and tested with synthetic logic only; no manuscript review or edits, no actual reader evidence. Independent execution, consent and publication production checks remain outstanding.
+
+## Current custody — 15 December 2026
+Signature v2 remains frozen for PVP-41; [current audit](../../continuity/audits/DOCUMENTATION-AUDIT-2026-12-15.md). No further revision requested.
