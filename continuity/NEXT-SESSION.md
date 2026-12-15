@@ -1,12 +1,15 @@
 # Next session handover
 
+## CURRENT — 15 December 2026 (supersedes older instructions below)
+Read AGENTS.md, governance, [current state](CURRENT-STATE.md), [audit](audits/DOCUMENTATION-AUDIT-2026-12-15.md), [backlog](BACKLOG.md) and [current acquisition addendum](../publishing/apress/submissions/acquisition-status-addendum.md). Preserve frozen Chapter 41 v2 and all canonical assets; no new manuscript or framework review. CAP-009: verify author facts privately using [current package](../publishing/apress/submissions/author-credibility-package-2026-12-15.md). CAP-010: independent PVP-41 execution and actual delivery commitment; rights/public/AI clearance and commissioning discussion outstanding. CAP-008 deferred, CAP-006 partial. PR #24 is the working integration candidate; verify live state. Older directions below are historical, not executable priorities.
+
 ## Completed and partial recovery
 
 CAP-003: [Chapter 1 manuscript](../manuscript/part-01/chapter-01/chapter-01-acquisition-v1.md), recovery commit 5f4a9d7fc14025ee37f8a78120f4b05cbde2c539. Frozen draft preserved as visible-source transcription and editable figure derivatives.
 
 CAP-004: [Chapter 10 authoring package](../editorial/authoring-blueprints/Chapter_10_Authoring_Package_Recovered.md), recovery commit 7daf061e2807a45d66e1765b162f0dd69e88b531. No manuscript written.
 
-CAP-005: [Chapter 41 authoring package](../editorial/authoring-blueprints/Chapter_41_Authoring_Package_Recovered.md), recovery commit 54e2c204ab9737b50de8224354e572e0aea10ccb. Original §13.2 is ADR field guidance, not a fully populated ADR. No manuscript written.
+CAP-005: [Chapter 41 authoring package](../editorial/authoring-blueprints/Chapter_41_Authoring_Package_Recovered.md), recovery commit 54e2c204ab9737b50de8224354e572e0aea10ccb. Original §13.2 is ADR field guidance, not a fully populated ADR. No manuscript written at the recovery stage; subsequent Chapter 41 v2 is now authored.
 
 CAP-006: [commercial recovery manifest](../publishing/apress/submissions/historical-recovery/CAP-006-RECOVERY-MANIFEST.md), recovery commit 61bd8a2fc83d148c02733e797656b82a75d35b37. Four original library documents match their existing masters; historical publishing handover section 10 and four exact-source extract collections preserved. PARTIAL/BLOCKED: later original conversation bodies unavailable. Do not claim exhaustive recovery, invent missing commercial responses or replace existing accepted drafts. Preserve authentic original text if user supplies the relevant export. No new acquisition review or external publisher contact occurred. No final verified author biography, genuine feedback or delivery commitment supplied.
 
@@ -14,7 +17,7 @@ CAP-006: [commercial recovery manifest](../publishing/apress/submissions/histori
 
 All nine original PRs merged. Main asset integration revision: 6272044e2b4e4d1dd110cda0f1a48e1aec30f4f6. See [integration record](CAP-007-INTEGRATION-RECORD.md). No frozen-source change, release or external submission. Read actual current main at startup. CAP-006 remains partial.
 
-## Recommended next bounded task — CAP-008 (only on author instruction)
+## Historical recommendation — CAP-008 (deferred; do not execute without new author instruction)
 
 Write Chapter 10 — The Canonical Fabric Architecture from the recovered authoring package, canonical Development Blueprint, Style Bible, chapter contract, exact Atlas defaults and original Meridian fixture. Keep the frozen architecture and existing manuscripts unchanged. Do not claim a successful refund, completed write or production proof. The proposed figure labels and word allocation require editorial treatment during authoring; no new architecture assessment. CAP-009 and CAP-010 remain blocked on real author and reviewer inputs. Follow the author's explicit next request if different.
 
