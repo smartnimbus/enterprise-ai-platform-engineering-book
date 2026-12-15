@@ -50,3 +50,6 @@ Saved public-safe commercial assessment and source links under publishing/apress
 
 ## 2026-12-15 — documentation reconciliation
 Live main and PR #24 inspected. Initial trees 417/443 files, 35 changed paths, no deletion, 33 frozen-group identities unchanged. 50/50 historical manifest rows and 12/12 Ch41 v2 companion blob identities matched; 140 relative target checks in 13 active documents resolved. Full link sweep exceeded connector call cap; local clone DNS failed. Captured current public-safe author drafts (not historical originals), full tree inventory, current acquisition/navigation overlays and audit record. Private PVP materials and author evidence excluded. No manuscript edit, new CI or approval. CAP-006 partial, CAP-008 deferred, CAP-009 factual evidence and CAP-010 human execution pending. Prompts and frozen figures unchanged.
+
+## CAP-012–016 execution
+Author authorised sequence. Verified remote tree, manifests and Ch41 identity; local archives and synthetic PVP tests; local provisional 10-page proof rendered. Working submission index, unsigned disclosure and enquiry draft prepared. No publisher contact or independent results. Full checkout DNS blocked. See CAP-012-013 execution record. No frozen edits or prompt changes.

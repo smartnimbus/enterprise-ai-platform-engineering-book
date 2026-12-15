@@ -16,4 +16,10 @@ Bounded recovery and authoring continuity view; not a replacement roadmap. The h
 | CAP-010 | Practitioner feedback / delivery commitment | PVP-41 PREPARED; independent execution and actual author commitment pending | [Public protocol and restricted pack custody](../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) | Recruit independent cohort and assessors; private data/consent, actual results and author commitment |
 | CAP-011 | Chapter 41 manuscript and approved Signature Revision v2 | V2 AUTHORED; frozen for PVP-41; working PR #24 pending integration | [Signature v2](../manuscript/part-07/chapter-41/chapter-41-signature-v2.md); v1 retained | Actual proof, full validation and independent acceptance outstanding |
 
+| CAP-012 | Repository final convergence | PARTIAL; integration candidate verified | [Execution](audits/CAP-012-013-EXECUTION-2026-12-15.md) | Full checkout/semantic and anchor audit outstanding |
+| CAP-013 | Production validation | PARTIAL; local Ch41 proof and PVP tests executed | [Execution](audits/CAP-012-013-EXECUTION-2026-12-15.md) | Official seven-page proof and existing pinned validators outstanding |
+| CAP-014 | Rights, permissions, AI disclosure | DRAFT intake prepared; factual clearance blocked | [Working package](../publishing/apress/submissions/CURRENT-COMMISSIONING-WORKING-PACKAGE.md) | Author and publisher confirmation |
+| CAP-015 | Submission assembly | WORKING index prepared, not approved | [Working package](../publishing/apress/submissions/CURRENT-COMMISSIONING-WORKING-PACKAGE.md) | Rights, facts, delivery, production and actual independent evidence |
+| CAP-016 | Commissioning engagement | Draft enquiry only; not sent | [Working package](../publishing/apress/submissions/CURRENT-COMMISSIONING-WORKING-PACKAGE.md) | Author confirmation and actual publisher contact |
+
 For future tasks: ID, task, owner role, source issue or existing task, status, exact output path/commit, dependency, next action. Do not mark a summary as a captured full deliverable. No additional task needed for unaffected topics.

@@ -22,8 +22,9 @@ Status: working index, 2026-11-26. Scope: selected recent conversation-derived k
 | KN-016 | All nine working PRs integrated with original ancestry and unchanged frozen sources; CAP-006 remains incomplete | Verified integrated working baseline, not publication approval | CAP-007, 6272044e2b4e4d1dd110cda0f1a48e1aec30f4f6 | Working source custody | [Integration record](../continuity/CAP-007-INTEGRATION-RECORD.md) |
 | KN-017 | Chapter 41 applies four Atlas defaults to seven-step investment appraisal, three-year economics and four linked records | Author-side acquisition draft; hypothetical examples | Chapter 41 production | CH-041, D-01/02/03/26 | [Manuscript](../manuscript/part-07/chapter-41/chapter-41.md) |
 | KN-018 | PVP-41 tests independent application through three case pairs, non-compensable gates and participant-level endpoint, not Fabric preference | Programme prepared; no actual results; private case/answer custody | Author PVP-41 instruction | CH-041, D-01/02/03/26, CAP-010 | [Public protocol](../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) |
-
 | KN-019 | Author credibility rests on verified personal responsibilities, evidence and independent corroboration, not promotional titles | Current author-confirmed descriptors; factual verification pending | Author credibility session | CAP-009 | [Current drafts](../publishing/apress/submissions/author-credibility-package-2026-12-15.md) |
+
+| KN-020 | Local production proof is 10 provisional pages; study archive checks do not establish reader success | Executed sandbox checks, working proof only | CAP-012/013 | Ch41, PVP-41 | [Execution](../continuity/audits/CAP-012-013-EXECUTION-2026-12-15.md) |
 
 ## Authority and source resolution
 

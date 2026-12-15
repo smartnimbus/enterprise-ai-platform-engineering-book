@@ -33,3 +33,6 @@ Author froze Chapter 41 v2 for this study. [Public protocol and restricted archi
 
 ## Current commercial custody
 [Author credibility package](../publishing/apress/submissions/author-credibility-package-2026-12-15.md) contains current public-safe drafts, not verified career evidence. [Current acquisition addendum](../publishing/apress/submissions/acquisition-status-addendum.md) supersedes older status claims; four distinct chapter manuscripts located (1, 13, 16, 41), not 58. No actual PVP results, confirmed author commitment or publisher contact.
+
+## Execution update — 15 December 2026
+[CAP-012/013 execution evidence](audits/CAP-012-013-EXECUTION-2026-12-15.md), [current working submission](../publishing/apress/submissions/CURRENT-COMMISSIONING-WORKING-PACKAGE.md). Local Ch41 provisional proof 10 pages, PVP archive and synthetic tests pass; full checkout blocked. Human gates remain open. PR #24 working integration authorised; verify live disposition.
