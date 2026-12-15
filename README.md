@@ -2,7 +2,7 @@
 
 **Book:** *The Enterprise AI Agent Fabric: Designing, Governing and Operating AI Agents at Scale*
 
-This is the controlled manuscript and editorial workspace for a proposed professional reference book. The repository operating model is [REPOSITORY-GOVERNANCE.md](REPOSITORY-GOVERNANCE.md). The architecture, 58-chapter structure, D-01–D-30 decision IDs/defaults, and Meridian Evidence Fixture v1.0 are frozen by prior programme decisions. The integrated working baseline is on `main`; latest Chapter 41 and acquisition documentation is in [PR #24](https://github.com/smartnimbus/enterprise-ai-platform-engineering-book/pull/24) until verified integration. The repository is not a complete published book.
+This is the controlled manuscript and editorial workspace for a proposed professional reference book. The repository operating model is [REPOSITORY-GOVERNANCE.md](REPOSITORY-GOVERNANCE.md). The architecture, 58-chapter structure, D-01–D-30 decision IDs/defaults, and Meridian Evidence Fixture v1.0 are frozen by prior programme decisions. The integrated working baseline is on `main`; Chapter 41 and acquisition documentation were integrated by [PR #24](https://github.com/smartnimbus/enterprise-ai-platform-engineering-book/pull/24) at verified merge `3ca45e842a815add47fedca21a76dafb0e6171ae`. See [integration verification](continuity/audits/CAP-012-INTEGRATION-VERIFICATION.md). The repository is not a complete published book.
 
 ## Start here
 - [Style Bible v1.2](editorial/style/style-v1.2.md)
