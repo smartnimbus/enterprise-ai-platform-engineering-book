@@ -6,7 +6,7 @@ Status: working index, 2026-11-26. Scope: selected recent conversation-derived k
 |---|---|---|---|---|---|
 | KN-001 | Decision-to-evidence is principal commercial differentiation; synthesis not invention | Accepted direction in user instructions | Commercial acquisition package §3 | CH-001, CH-010, CH-023 | [Insights](../publishing/apress/submissions/ACQUISITION-INSIGHTS.md) |
 | KN-002 | Chapter 1 motivates investment, Chapter 41 executes appraisal | Working editorial guidance | Chapter 41 authoring package §§8–13 | CH-001, CH-041, D-01, D-02, D-03, D-26 | [Ch41](../editorial/notes/CHAPTER-41-NOTES.md) |
-| KN-003 | Chapter 10 selected over Chapter 41 for architectural coherence; prior procedural recommendation superseded for next sample only | Editorial recommendation, author acceptance not inferred | Chapter 10 vs Chapter 41 final decision | CH-010, CH-013, CH-016, CH-041 | [Ch10](../editorial/notes/CHAPTER-10-NOTES.md) |
+| KN-003 | Chapter 10 selected over Chapter 41 for architectural coherence; prior procedural recommendation superseded for next sample only | Historical recommendation; superseded by author-directed Chapter 41 priority AD-09 | Chapter 10 vs Chapter 41 final decision | CH-010, CH-013, CH-016, CH-041 | [Ch10](../editorial/notes/CHAPTER-10-NOTES.md) |
 | KN-004 | Four layers and eight planes are logical responsibilities, not twelve mandatory products | Source-backed guidance | Chapter 10 package §§7–8; Blueprint | CH-010–022, FIG-10-1 | [Rationale](../editorial/figures/DIAGRAM-RATIONALE.md) |
 | KN-005 | Denial succeeds while behavioural verification fails | Frozen synthetic case constraint | Meridian fixture dossier §§6–8 | CH-010, CH-013, CH-016, CH-018, D-18 | [Evidence notes](MERIDIAN-EVIDENCE-NOTES.md) |
 | KN-006 | No invented refund success, signature, memory write or synchronous trace | Frozen fixture constraints and derived editorial guidance | Chapter 10 package §§10–11; prior sample guidance | MF-EVD-CM-001 through MF-EVD-RG-001 | [Evidence notes](MERIDIAN-EVIDENCE-NOTES.md) |
@@ -22,6 +22,8 @@ Status: working index, 2026-11-26. Scope: selected recent conversation-derived k
 | KN-016 | All nine working PRs integrated with original ancestry and unchanged frozen sources; CAP-006 remains incomplete | Verified integrated working baseline, not publication approval | CAP-007, 6272044e2b4e4d1dd110cda0f1a48e1aec30f4f6 | Working source custody | [Integration record](../continuity/CAP-007-INTEGRATION-RECORD.md) |
 | KN-017 | Chapter 41 applies four Atlas defaults to seven-step investment appraisal, three-year economics and four linked records | Author-side acquisition draft; hypothetical examples | Chapter 41 production | CH-041, D-01/02/03/26 | [Manuscript](../manuscript/part-07/chapter-41/chapter-41.md) |
 | KN-018 | PVP-41 tests independent application through three case pairs, non-compensable gates and participant-level endpoint, not Fabric preference | Programme prepared; no actual results; private case/answer custody | Author PVP-41 instruction | CH-041, D-01/02/03/26, CAP-010 | [Public protocol](../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) |
+
+| KN-019 | Author credibility rests on verified personal responsibilities, evidence and independent corroboration, not promotional titles | Current author-confirmed descriptors; factual verification pending | Author credibility session | CAP-009 | [Current drafts](../publishing/apress/submissions/author-credibility-package-2026-12-15.md) |
 
 ## Authority and source resolution
 
