@@ -29,3 +29,27 @@ Read AGENTS, continuity and capture rules; compared actual working submission fi
 ## 2026-11-26 — CAP-007 working integration
 
 Read AGENTS, continuity records and author-authorised amendment. Integrated PRs #22, #19, #21 (retargeted from #19 to main), #11, #7, #9, #13, #17, #15 via merge commits. #9 and #17 initial merge attempts returned conflicts; resolved the two overlapping navigation paths via merge-parent commits on topic branches (#9/#13/#17/#15), preserving source blob identities and ancestry. Asset integration revision 6272044e2b4e4d1dd110cda0f1a48e1aec30f4f6. Verified 129 exact changed blobs plus two reconciled README paths, 24 unchanged frozen blobs, 50/50 acquisition manifest path/blob/size matches, no missing baseline file or unexpected path. All 13 non-main heads ahead=0; zero open PRs before closure. Closure-only changes via separate PR. Prior mechanical and preflight results retained; no new CI execution, independent review or production approval claimed. CAP-006 remains partial; no missing original invented. No branch deletion, release, external contact, architecture, chapter content or canonical source change. Chapter/diagram notes and prompts N/A: only integration state changed. CAP-008 recommended upon author instruction. See integration record.
+
+## Chapter 41 production session
+Author requested complete Chapter 41 and publisher self-review. Working branch `docs/chapter-41-business-case`: manuscript, four extracted artefacts, validation JSON and self-review saved. Exact defaults, arithmetic, step structure and remote file retrieval checked. No frozen-source edits. Page fit, full CI and independent review outstanding. CAP-008 deferred; CAP-006 remains partial. Prompt library unchanged (no new reusable instruction required).
+
+## Chapter 41 publication-candidate review
+Inspected pinned manuscript, four artefacts, validation, figures, Chapter 10 package and competitor catalogue contents. Durable review saved in editorial/reviews/CHAPTER-41-PUBLICATION-CANDIDATE-REVIEW.md. No manuscript or frozen-source change; no publisher contact or independent approval. PR #24 remains working review.
+
+## Chapter 41 Signature Revision v2 planning
+Saved editorial/authoring-blueprints/Chapter_41_Signature_Revision_v2_Plan.md. Six accepted improvements mapped to placements and estimated net +80 words, two figure derivatives, four revision-linked records and templates, minimal/maximum implementation paths. Correct prospective reversal uses hypothetical £20k extra transition and £5k sunk discovery, not £12k full-horizon reversal alone. No manuscript change or independent approval.
+
+## Chapter 41 Signature Revision v2 execution
+Six approved changes implemented; manuscript chapter-41-signature-v2.md, four revision-linked specimens, four blank templates, evidence index, reconsideration CSV, two SVG derivatives, validation-v2.json and redline-v2.md. Exact defaults and arithmetic checked, v1 narrative unchanged. £20k additional transition reverses prospective comparison by £7k after £5k sunk discovery. No frozen changes, no publication acceptance. Actual proof and independent checks pending.
+
+## PVP-41 programme design and preparation
+Author instructed freeze/no manuscript review. Complete private facilitator and participant packs, three standalone case pairs with staged updates, assessor key/rubric, scorecards, forms, scoring XLSX, analysis/test script and report template generated. Seven frozen reference hashes, arithmetic, sequence balance, synthetic scoring tests and archive segregation verified; no real participants/results. Public-safe [protocol and exact archive hashes](../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) committed; restricted full files delivered via conversation, not public repo. No frozen edits. Prompt/diagram source unchanged; no new reusable prompt or figure needed. Human execution pending.
+
+## Acquisition readiness and 90-day commercial strategy
+Saved public-safe commercial assessment and source links under publishing/apress/submissions/ACQUISITION-READINESS-AND-90-DAY-STRATEGY-2026-11-26.md. Frozen assets assumed complete for commercial analysis, not independently audited. No manuscript edit, actual reviewer data, author verification or publisher contact. Public repository and AI-policy clearance identified as critical. CAP-006 partial, CAP-009/010 pending.
+
+## 2026-12-15 — documentation reconciliation
+Live main and PR #24 inspected. Initial trees 417/443 files, 35 changed paths, no deletion, 33 frozen-group identities unchanged. 50/50 historical manifest rows and 12/12 Ch41 v2 companion blob identities matched; 140 relative target checks in 13 active documents resolved. Full link sweep exceeded connector call cap; local clone DNS failed. Captured current public-safe author drafts (not historical originals), full tree inventory, current acquisition/navigation overlays and audit record. Private PVP materials and author evidence excluded. No manuscript edit, new CI or approval. CAP-006 partial, CAP-008 deferred, CAP-009 factual evidence and CAP-010 human execution pending. Prompts and frozen figures unchanged.
+
+## CAP-012–016 execution
+Author authorised sequence. Verified remote tree, manifests and Ch41 identity; local archives and synthetic PVP tests; local provisional 10-page proof rendered. Working submission index, unsigned disclosure and enquiry draft prepared. No publisher contact or independent results. Full checkout DNS blocked. See CAP-012-013 execution record. No frozen edits or prompt changes.

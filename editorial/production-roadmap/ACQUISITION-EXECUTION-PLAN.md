@@ -1,4 +1,7 @@
 # Acquisition Execution Plan
+
+
+> **15 December 2026 status overlay:** Historical plan and estimates retained; do not execute old PR/authoring instructions or treat earlier status as live. Read [current state](../../continuity/CURRENT-STATE.md) and [current acquisition addendum](../../publishing/apress/submissions/acquisition-status-addendum.md). Ch1/13/16 manuscripts exist; Ch41 v2 authored and frozen for PVP-41; Ch10 deferred. Current priorities are author facts, rights/AI clearance, independent evidence and commissioning. No publication approval.
 2026-11-25. Execution companion to [Master Publishing Roadmap](MASTER-PUBLISHING-ROADMAP.md), not a replacement roadmap. Baseline main cc728dbe; PR7 ce295338 (Ch13 manuscript 79c550d3), PR9 02a2ab7d, PR11 eec11f44. Existing G0–G6; no new governance. All effort estimates indicative qualified human hours, overlapping, not measured. Do not claim approval.
 
 ## Work packages
