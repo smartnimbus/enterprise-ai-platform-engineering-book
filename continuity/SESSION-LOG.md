@@ -53,3 +53,6 @@ Live main and PR #24 inspected. Initial trees 417/443 files, 35 changed paths, n
 
 ## CAP-012–016 execution
 Author authorised sequence. Verified remote tree, manifests and Ch41 identity; local archives and synthetic PVP tests; local provisional 10-page proof rendered. Working submission index, unsigned disclosure and enquiry draft prepared. No publisher contact or independent results. Full checkout DNS blocked. See CAP-012-013 execution record. No frozen edits or prompt changes.
+
+## Verified working integration
+PR #24 merged at 3ca45e842a815add47fedca21a76dafb0e6171ae; all 450 candidate file identities matched main; no frozen edits. See [integration verification](audits/CAP-012-INTEGRATION-VERIFICATION.md). Full audit, official proof and external evidence remain open. No release or external submission.

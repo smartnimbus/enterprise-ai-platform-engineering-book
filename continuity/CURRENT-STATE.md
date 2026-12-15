@@ -1,6 +1,6 @@
 # Current state — reconciled 2026-12-15
 
-**Latest verified snapshot:** main `0789581aa470fa1f1086dd3e1de6971bb23b0880`; PR #24 working head at audit start `e5b0e8ef8f3a44c50cacd89483a723cb6eb86da9`. PR open and reported mergeable. Read [audit](audits/DOCUMENTATION-AUDIT-2026-12-15.md) and [next session](NEXT-SESSION.md) for current priorities. Historical snapshot below is not current instruction.
+**Latest verified integration:** PR #24 merged at `3ca45e842a815add47fedca21a76dafb0e6171ae`; all 450 candidate paths/blob identities matched. [Integration verification](audits/CAP-012-INTEGRATION-VERIFICATION.md). Read live refs at startup; historical snapshots below are not current instructions. Full audit and official proof remain partial.
 
 Snapshot after verified integration of all nine original outstanding pull requests. This closure record is prepared at the integration revision below; recheck live refs at startup. Recheck live refs at startup; this file is not an assertion of current remote state forever.
 

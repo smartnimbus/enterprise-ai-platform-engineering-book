@@ -1,6 +1,6 @@
 # Acquisition status addendum — current 2026-12-15
 
-This current section supersedes earlier production-status statements in Proposal V2, executive pitch, submission plan, roadmap and historical index; those pinned source versions remain unchanged. Working PR #24, not publication approval or external submission.
+This current section supersedes earlier production-status statements in Proposal V2, executive pitch, submission plan, roadmap and historical index; those pinned source versions remain unchanged. PR #24 integrated at `3ca45e842a815add47fedca21a76dafb0e6171ae`; working custody only, not publication approval or external submission.
 
 | Asset | Current verified repository state |
 |---|---|
@@ -8,7 +8,7 @@ This current section supersedes earlier production-status statements in Proposal
 | Chapter 10 | [Recovered authoring package](../../../editorial/authoring-blueprints/Chapter_10_Authoring_Package_Recovered.md); no completed manuscript located; deferred |
 | Chapter 13 | [Acquisition manuscript](../acquisition-samples/manuscripts/chapter-13-context-acquisition-v1.md), figures and author proof; independent acceptance pending |
 | Chapter 16 | [Acquisition manuscript](../acquisition-samples/manuscripts/chapter-16-gateway-control-plane-acquisition-v1.md), figures and author proof; independent acceptance pending |
-| Chapter 41 | [Signature Revision v2](../../../manuscript/part-07/chapter-41/chapter-41-signature-v2.md), frozen for PVP-41; v1 retained; seven-page fit and proof pending |
+| Chapter 41 | [Signature Revision v2](../../../manuscript/part-07/chapter-41/chapter-41-signature-v2.md), frozen for PVP-41; v1 retained; provisional sandbox proof 10 pages; seven-page fit and official proof pending |
 | Decision Atlas | 30 catalogue entries; six F1 page manuscripts and existing author proofs |
 | Practitioner assets | [Chapter 41 records/templates](../../../manuscript/part-07/chapter-41/); 12/12 recorded companion blob identities matched |
 | PVP-41 | [Protocol](../../../editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md), private packs prepared; no actual results |
