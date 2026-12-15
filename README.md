@@ -2,7 +2,7 @@
 
 **Book:** *The Enterprise AI Agent Fabric: Designing, Governing and Operating AI Agents at Scale*
 
-This is the controlled manuscript and editorial workspace for a proposed professional reference book. The repository operating model is [REPOSITORY-GOVERNANCE.md](REPOSITORY-GOVERNANCE.md). The architecture, 58-chapter structure, D-01–D-30 decision IDs/defaults, and Meridian Evidence Fixture v1.0 are frozen by prior programme decisions. The consolidated book, evidence and publishing materials are available on the default `main` branch.
+This is the controlled manuscript and editorial workspace for a proposed professional reference book. The repository operating model is [REPOSITORY-GOVERNANCE.md](REPOSITORY-GOVERNANCE.md). The architecture, 58-chapter structure, D-01–D-30 decision IDs/defaults, and Meridian Evidence Fixture v1.0 are frozen by prior programme decisions. The integrated working baseline is on `main`; latest Chapter 41 and acquisition documentation is in [PR #24](https://github.com/smartnimbus/enterprise-ai-platform-engineering-book/pull/24) until verified integration. The repository is not a complete published book.
 
 ## Start here
 - [Style Bible v1.2](editorial/style/style-v1.2.md)
@@ -75,3 +75,10 @@ The original [book baseline PR #1](https://github.com/smartnimbus/enterprise-ai-
 - [CAP-007 integration verification](continuity/CAP-007-INTEGRATION-RECORD.md)
 
 Working integration is complete; CAP-006 source recovery remains partial. No publication release or independent acceptance is implied.
+
+## Current documentation and acquisition status — 15 December 2026
+- [Current state](continuity/CURRENT-STATE.md), [documentation audit](continuity/audits/DOCUMENTATION-AUDIT-2026-12-15.md) and [handover](continuity/NEXT-SESSION.md).
+- [Chapter 41 Signature Revision v2](manuscript/part-07/chapter-41/chapter-41-signature-v2.md) — frozen for PVP-41; proof and independent acceptance pending.
+- [PVP-41 public protocol](editorial/validation/chapter-41/PVP-41-PUBLIC-PROTOCOL.md) — prepared, not executed; restricted packs held privately.
+- [Author credibility drafts](publishing/apress/submissions/author-credibility-package-2026-12-15.md) — verification pending.
+- [Acquisition status addendum](publishing/apress/submissions/acquisition-status-addendum.md) — current source status takes precedence over historical commercial estimates; four distinct chapter manuscripts located, 58 planned.
