@@ -8,9 +8,10 @@
 **Approver:** Author / Editorial Director  
 **Governing editorial authority:** `style-v1.2.md`  
 **Classification:** Programme governance; not manuscript prose  
-**Last verified:** 2026-11-24
+**Historical baseline verified:** 2026-11-24  
+**Current navigation:** [15 December documentation audit](continuity/audits/DOCUMENTATION-AUDIT-2026-12-15.md) and [current state](continuity/CURRENT-STATE.md). Bootstrap text is historical; governance rules and effective amendment unchanged.
 
-> **Bootstrap status (verified).** At drafting time GitHub reports repository size `0`, default branch designation `main`, and no initial Git commit or tree. Consequently the manuscript, Style Bible and other book files are **not yet installed in the remote repository**. The file locations below are the required *target configuration*, not a claim about existing remote files. Existing conversation artefacts must be imported by an independently verified manifest, never inferred to be present because they were created earlier in a chat. The very first governance commit is a one-time repository bootstrap exception; after that, use pull requests for all controlled changes.
+> **Historical bootstrap snapshot (2026-11-24; superseded for repository status).** At drafting time GitHub reports repository size `0`, default branch designation `main`, and no initial Git commit or tree. Consequently the manuscript, Style Bible and other book files are **not yet installed in the remote repository**. The file locations below are the required *target configuration*, not a claim about existing remote files. Existing conversation artefacts must be imported by an independently verified manifest, never inferred to be present because they were created earlier in a chat. The very first governance commit is a one-time repository bootstrap exception; after that, use pull requests for all controlled changes.
 
 ## Effective amendment — working baseline integration (2026-11-25)
 
@@ -28,7 +29,7 @@ This governance document neither retroactively approves previous drafts nor subs
 
 **Mandatory operating principles:** (i) one authoritative editable source per artefact; (ii) provenance of every derived representation; (iii) no deletion or untracked rewriting of frozen artefacts; (iv) roles separated for authoring, review, approval and publication; (v) traceable changes through issues, pull requests and release manifests; (vi) zero invented Meridian IDs or observations; (vii) synthetic evidence labelled as synthetic; (viii) the book must remain complete without a companion site.
 
-## 2. Verified starting position and bootstrap
+## 2. Historical starting position and bootstrap
 
 | Item | Verified 2026-11-24 | Required target |
 |---|---|---|
